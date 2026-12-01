@@ -1,6 +1,6 @@
 {
-    "versionCode": 118,
-    "versionName": "1.2.16",
+    "versionCode": 119,
+    "versionName": "1.2.17",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Playlist switcher: now reachable from Live TV, TV Guide, Movies, Series and Sports — not just Home\n• Sports: Back from a league page now returns to the Sports home, and Sports opens on the home screen\n• Move window: pressing Right jumps straight to Save\n• Import and sync warnings no longer show the playlist's server address\n• Update errors now show the real reason under the message instead of only \"network request failed\"\n• About page: the crash record now says Ronin"
+    "notes": "• TV Guide: a broken guide address saved on a playlist is now cleared automatically, so the panel's real guide loads again\n• Playlist sync can no longer register a broken guide address as an EPG source"
 }
