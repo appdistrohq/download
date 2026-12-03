@@ -1,6 +1,6 @@
 {
-    "versionCode": 120,
-    "versionName": "1.2.18",
+    "versionCode": 121,
+    "versionName": "1.2.19",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• TV Guide: a broken guide address saved on a playlist is now cleared automatically, so the panel's real guide loads again\n• Playlist sync can no longer register a broken guide address as an EPG source\n• Playlist guide feeds now refresh themselves every 24 hours, so the guide stays populated instead of fading to empty"
+    "notes": "• Add Playlist is now in the Playlists menu at the top\n• Pressing Right on a category pops up the category search\n• New playlists download their TV guide automatically — no manual sync needed in the TV Guide"
 }
