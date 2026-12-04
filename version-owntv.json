@@ -1,6 +1,6 @@
 {
-    "versionCode": 121,
-    "versionName": "1.2.19",
+    "versionCode": 122,
+    "versionName": "1.2.20",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Add Playlist is now in the Playlists menu at the top\n• Pressing Right on a category pops up the category search\n• New playlists download their TV guide automatically — no manual sync needed in the TV Guide"
+    "notes": "• Kids section added to the sidebar — 8 kids rails + Kids Live TV\n• Because you watched: picks in Movies and Series (For you in the categories list)\n• Series network tabs now show the background + details for the show you're on\n• EPG Sources list no longer shows guide addresses"
 }
