@@ -1,6 +1,6 @@
 {
-    "versionCode": 124,
-    "versionName": "1.2.22",
+    "versionCode": 126,
+    "versionName": "1.2.24",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Stall timeout: if a stream does not start within 30 seconds, you get another copy / retry / keep waiting / stop — no more endless spinning\n• Saved-password unlock now goes straight to Home\n• Kids: highlighted poster no longer cut off, and the highlighted title's backdrop shows behind the rails\n• Series network tabs: search is back on top, and Left on the first column opens categories again (same fix in For you)"
+    "notes": "• Fixed the crash that stopped the last beta from opening at all\n• Sync rebuilt: favourites, watched history and Continue Watching now carry between TVs and phone — favourites also upload the moment you add one\n• Email code unlock during first-time setup now goes straight to Home\n• Kids: backdrop fills the whole screen, there's a search bar, See all opens the full library, Back from a title returns to Kids, and the \"All Animated Movies\" rail is gone\n• After watching most of a title you're asked \"More like this / Not for me\" — your answers shape the For you picks (also on title pages)\n• Movies + Series: Left on the first screen now opens categories\n• Apple TV+ added to the Series network tabs\n• UFC events show the UFC channels in Watch live, and playlist sign-in can take the password from your phone"
 }
