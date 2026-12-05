@@ -1,6 +1,6 @@
 {
-    "versionCode": 122,
-    "versionName": "1.2.20",
+    "versionCode": 123,
+    "versionName": "1.2.21",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Kids section added to the sidebar — 8 kids rails + Kids Live TV\n• Because you watched: picks in Movies and Series (For you in the categories list)\n• Series network tabs now show the background + details for the show you're on\n• EPG Sources list no longer shows guide addresses"
+    "notes": "• Kids: 2 new rails — All Kids Movies + All Kids Shows, 100 random picks from your playlists, refreshed every time you open Kids"
 }
