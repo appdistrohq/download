@@ -1,6 +1,6 @@
 {
-    "versionCode": 124,
-    "versionName": "1.2.22",
+    "versionCode": 125,
+    "versionName": "1.2.23",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Stall timeout: if a stream does not start within 30 seconds, you get another copy / retry / keep waiting / stop — no more endless spinning\n• Saved-password unlock now goes straight to Home\n• Kids: highlighted poster no longer cut off, and the highlighted title's backdrop shows behind the rails\n• Series network tabs: search is back on top, and Left on the first column opens categories again (same fix in For you)"
+    "notes": "• Kids: the highlighted title's backdrop now fills the whole screen, there is a search bar, and All Kids Movies / All Kids Shows open the full library — the \"All Animated Movies\" rail is gone\n• Going into a title from Kids and back now returns to Kids, not Movies\n• UFC events: channels with UFC in the name now show under Watch live\n• Playlist Edit sign-in: enter the password with your phone instead of typing it with the remote"
 }
