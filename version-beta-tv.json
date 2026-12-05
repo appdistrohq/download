@@ -1,6 +1,6 @@
 {
-    "versionCode": 123,
-    "versionName": "1.2.21",
+    "versionCode": 124,
+    "versionName": "1.2.22",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Kids: 2 new rails — All Kids Movies + All Kids Shows, 100 random picks from your playlists, refreshed every time you open Kids"
+    "notes": "• Stall timeout: if a stream does not start within 30 seconds, you get another copy / retry / keep waiting / stop — no more endless spinning\n• Saved-password unlock now goes straight to Home\n• Kids: highlighted poster no longer cut off, and the highlighted title's backdrop shows behind the rails\n• Series network tabs: search is back on top, and Left on the first column opens categories again (same fix in For you)"
 }
