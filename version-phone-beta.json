@@ -1,8 +1,6 @@
 {
-  "versionName": "1.3.31",
-  "versionCode": 55,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.31/app.apk",
-  "notes": "• No more stream picker when there's nothing to pick: a title on 1 playlist now plays straight away
-• The picker only shows when a title is on 2 or more playlists, so you can choose which playlist plays it
-• Resume keeps your place — playback starts where you left off"
+  "versionName": "1.3.32",
+  "versionCode": 56,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.32/app.apk",
+  "notes": "• Nutflix added to the adult filters: titles in a Nutflix category no longer show in Continue Watching or the Home Live TV rail\n• New diagnostics for the 'No IPTV playlists enabled' screen: reopens now log what the device check found, so a copied log shows exactly why the playlists went missing"
 }
