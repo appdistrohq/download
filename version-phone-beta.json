@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.32",
-  "versionCode": 56,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.32/app.apk",
-  "notes": "• Nutflix added to the adult filters: titles in a Nutflix category no longer show in Continue Watching or the Home Live TV rail\n• New diagnostics for the 'No IPTV playlists enabled' screen: reopens now log what the device check found, so a copied log shows exactly why the playlists went missing"
+  "versionName": "1.3.33",
+  "versionCode": 57,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.33/app.apk",
+  "notes": "• New Apple TV+ tab in Series — Apple shows sit alongside Netflix, HBO, Prime Video, Disney+ and Hulu\n• Search box in the categories drawer — type to find a category by name, even one filed inside a folder"
 }
