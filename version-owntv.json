@@ -1,6 +1,6 @@
 {
-    "versionCode": 127,
-    "versionName": "1.2.25",
-    "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "- Player pop-ups (Audio, Subtitles, Info, Speed, Sources and the rest) now take the remote properly — their buttons work, and Back always closes them\n- Back also clears the stream-info overlay\n- Player overlay no longer lingers after going fullscreen from the guide/list preview — it now fades on time\n- Kids screen gets the Series/Movies layout: hero up top with the focused title's info, rails lower, search in a toolbar row under the hero\n- Home rails stick to 1080p copies — 4K HEVC only when it's the only copy\n- Pressing Play on a title with more than 1 copy in the playlist opens a picker listing every copy with its quality and approximate bandwidth (Low / Medium / High / Very high); a title with 1 copy plays straight away"
+  "versionCode": 128,
+  "versionName": "1.2.26",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
+  "notes": "- The hero's Play button now follows the same rules as the rest of Home: a fresh play picks the 1080p copy, and a title with more than 1 copy in the playlist opens the copy picker\n- The copy picker, with approximate bandwidth for each copy, now works from Home as well as from Movies and Series\n- Copies are recognised by title even when a copy's year is off by 1 or its name carries a year or edition suffix, so the picker and the 1080p pick now find copies they missed before"
 }
