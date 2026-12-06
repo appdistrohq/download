@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.33",
-  "versionCode": 57,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.33/app.apk",
-  "notes": "• New Apple TV+ tab in Series — Apple shows sit alongside Netflix, HBO, Prime Video, Disney+ and Hulu\n• Search box in the categories drawer — type to find a category by name, even one filed inside a folder"
+  "versionName": "1.3.34",
+  "versionCode": 58,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.34/app.apk",
+  "notes": "• Fixed: playlists could vanish on reopen ('No IPTV playlists enabled') and Home rails came up empty — the app now re-checks your playlists when the device check finishes"
 }
