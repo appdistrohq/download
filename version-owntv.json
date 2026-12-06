@@ -1,6 +1,6 @@
 {
-    "versionCode": 126,
-    "versionName": "1.2.24",
+    "versionCode": 127,
+    "versionName": "1.2.25",
     "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-    "notes": "• Fixed the crash that stopped the last beta from opening at all\n• Sync rebuilt: favourites, watched history and Continue Watching now carry between TVs and phone — favourites also upload the moment you add one\n• Email code unlock during first-time setup now goes straight to Home\n• Kids: backdrop fills the whole screen, there's a search bar, See all opens the full library, Back from a title returns to Kids, and the \"All Animated Movies\" rail is gone\n• After watching most of a title you're asked \"More like this / Not for me\" — your answers shape the For you picks (also on title pages)\n• Movies + Series: Left on the first screen now opens categories\n• Apple TV+ added to the Series network tabs\n• UFC events show the UFC channels in Watch live, and playlist sign-in can take the password from your phone"
+    "notes": "- Player pop-ups (Audio, Subtitles, Info, Speed, Sources and the rest) now take the remote properly — their buttons work, and Back always closes them\n- Back also clears the stream-info overlay\n- Player overlay no longer lingers after going fullscreen from the guide/list preview — it now fades on time\n- Kids screen gets the Series/Movies layout: hero up top with the focused title's info, rails lower, search in a toolbar row under the hero\n- Home rails stick to 1080p copies — 4K HEVC only when it's the only copy\n- Pressing Play on a title with more than 1 copy in the playlist opens a picker listing every copy with its quality and approximate bandwidth (Low / Medium / High / Very high); a title with 1 copy plays straight away"
 }
