@@ -4,3 +4,7 @@
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
   "notes": "- New: Background guide update — pick an hour in Settings → EPG Sources and the guide updates itself at that time each day, no need to leave the app open\n- A guide source set to Off is never auto-updated, including by the scheduled update\n- The scheduled update re-arms itself when the app starts"
 }
+
+
+
+
