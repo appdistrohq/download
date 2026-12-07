@@ -1,10 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "1.2.27",
+  "versionCode": 130,
+  "versionName": "1.2.28",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- New: Background guide update — pick an hour in Settings → EPG Sources and the guide updates itself at that time each day, no need to leave the app open\n- A guide source set to Off is never auto-updated, including by the scheduled update\n- The scheduled update re-arms itself when the app starts"
+  "notes": "- Copy picker: each copy now shows its real resolution and codec, and the bandwidth digging goes deeper (including working it out from file size + runtime) — far fewer \"—\" rows\n- All copies of a title now group together, including copies the panel names with front tags like \"4K:\", \"4KDV:\" or \"ALT:\"\n- Network tabs (Apple TV+, Netflix, and the rest) now rebuild when your library grows — no more frozen short lists until an app restart\n- Back from a movie opened from a Home rail now returns to Home, not the Movies section"
 }
-
-
-
-
