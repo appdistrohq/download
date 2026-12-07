@@ -1,8 +1,9 @@
 {
-  "versionName": "1.3.37",
-  "versionCode": 61,
+  "versionName": "1.3.38",
+  "versionCode": 62,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.37/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.38/app.apk",
   "mandatory": false,
-  "notes": "• New: Cast button in the player — cast movies and shows to a Chromecast, Shield or a TV with Chromecast built in\n• While casting, the phone is the remote: play, pause and seek from the player\n• Stop casting and playback picks up on the phone where the TV left off\n• Some streams (raw TS format) may not play on the TV yet — HLS and MP4 work best"
+  "notes": "• Cast button now also shows in the legacy player layout — it was missing there in 1.3.37
+• Cast movies and shows to a Chromecast, Shield or a TV with Chromecast built in; the phone becomes the remote while casting"
 }
