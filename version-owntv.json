@@ -2,5 +2,9 @@
   "versionCode": 129,
   "versionName": "1.2.27",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- The hero's Play button now follows the same rules as the rest of Home: a fresh play picks the 1080p copy, and a title with more than 1 copy in the playlist opens the copy picker\n- The copy picker, with approximate bandwidth for each copy, now works from Home as well as from Movies and Series\n- Copies are recognised by title even when a copy's year is off by 1 or its name carries a year or edition suffix, so the picker and the 1080p pick now find copies they missed before"
+  "notes": "- New: Background guide update — pick an hour in Settings → EPG Sources and the guide updates itself at that time each day, no need to leave the app open\n- A guide source set to Off is never auto-updated, including by the scheduled update\n- The scheduled update re-arms itself when the app starts"
 }
+
+
+
+
