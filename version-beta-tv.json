@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "1.2.27",
+  "versionCode": 131,
+  "versionName": "1.2.29",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- New: Background guide update — pick an hour in Settings → EPG Sources and the guide updates itself at that time each day, no need to leave the app open\n- A guide source set to Off is never auto-updated, including by the scheduled update\n- The scheduled update re-arms itself when the app starts"
+  "notes": "- Rescue re-issue: this is the 1.2.27 app under a higher version number, so it installs over the withdrawn 1.2.28 (which would not open) without uninstalling — no data lost\n- Background guide update — pick an hour in Settings → EPG Sources and the guide updates itself at that time each day, no need to leave the app open\n- A guide source set to Off is never auto-updated, including by the scheduled update\n- The scheduled update re-arms itself when the app starts"
 }
