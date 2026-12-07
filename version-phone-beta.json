@@ -1,10 +1,8 @@
 {
-  "versionName": "1.3.36",
-  "versionCode": 60,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.36/app.apk",
-  "notes": "• Ronin 2: pick your portal when you sign in — Portal 1, 2, 4, 6 or 7"
+  "versionName": "1.3.37",
+  "versionCode": 61,
+  "minSupportedVersionCode": 1,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.37/app.apk",
+  "mandatory": false,
+  "notes": "• New: Cast button in the player — cast movies and shows to a Chromecast, Shield or a TV with Chromecast built in\n• While casting, the phone is the remote: play, pause and seek from the player\n• Stop casting and playback picks up on the phone where the TV left off\n• Some streams (raw TS format) may not play on the TV yet — HLS and MP4 work best"
 }
-
-
-
-
