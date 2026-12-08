@@ -1,9 +1,12 @@
 {
-  "versionName": "1.3.38",
-  "versionCode": 62,
+  "versionName": "1.3.39",
+  "versionCode": 63,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.38/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.39/app.apk",
   "mandatory": false,
-  "notes": "• Cast button now also shows in the legacy player layout — it was missing there in 1.3.37
-• Cast movies and shows to a Chromecast, Shield or a TV with Chromecast built in; the phone becomes the remote while casting"
+  "notes": "• Live TV casting: cast a live channel to your TV
+• Switch channels on the phone and the TV follows
+• Play/pause from the phone while casting; stopping the cast returns playback to the phone
+• Ronin 2: sign-in now uses only the portal you pick
+• The Portal picker also shows when completing a synced Ronin 2 playlist"
 }
