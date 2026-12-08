@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "1.2.31",
+  "versionCode": 134,
+  "versionName": "1.2.32",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- Ronin 2 is here — pick your portal (1, 2, 4, 6, 7) when you sign in; change it later from the playlist\n- Fixed the guide source that showed as \"null\" — it arrived with the account sync and is now cleaned out for good\n- Movies: every copy now shows in the picker, with its real resolution and format\n- Back from a movie opened from Home now returns to Home\n- Series network tabs rebuild as new shows arrive\n- Removed the extra line on the welcome screen"
+  "notes": "- Copy picker: a copy's row now leads with its resolution — the category name no longer stands in for it\n- Copy picker: stream info (resolution, format, bandwidth) waits longer for the panel, retries once, and is remembered — reopening the picker shows it right away"
 }
