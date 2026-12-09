@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "1.2.34",
+  "versionCode": 137,
+  "versionName": "1.2.35",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- Trailers now play right in the hero: leave a title highlighted for 2 seconds and its trailer plays with sound — Settings → Playback can turn previews off, or mute them\n- Movies now has service tabs like Series: Netflix, Prime Video, Disney+, Hulu, and Apple TV+\n- Services show their logos in the tab row instead of just names\n- Every service tab is broken into rails: New, Drama, Action, Comedy, Horror, Documentary, and more — up to 50 titles per rail, all from your playlists\n- The copy picker now shows the title's artwork as its background"
+  "notes": "• New Ronin Core engine — Ronin now runs on its own engine\n• Downloads folder is now Ronin — existing downloads move over automatically\n• Everything carries over: playlists, favourites, history, settings\n• Sleep timer: if you use screen-off, you may need to turn it back on once"
 }
