@@ -1,6 +1,6 @@
 {
-    "versionCode": 118,
-    "versionName": "1.2.16",
-    "apkUrl": "https://github.com/appdistrohq/download/releases/latest/download/app.apk",
-    "notes": "• Playlist switcher: now reachable from Live TV, TV Guide, Movies, Series and Sports — not just Home\n• Sports: Back from a league page now returns to the Sports home, and Sports opens on the home screen\n• Move window: pressing Right jumps straight to Save\n• Import and sync warnings no longer show the playlist's server address\n• Update errors now show the real reason under the message instead of only \"network request failed\"\n• About page: the crash record now says Ronin"
+  "versionCode": 135,
+  "versionName": "1.2.33",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/latest/download/app.apk",
+  "notes": "- On start-up the app now asks before refreshing the guide — Refresh now or Later — so a big guide never slows the TV down on launch\n- Account sync rebuilt: favourites, watched history, and where you left off now sync properly between your devices\n- Kids section, with its own rails, search, and backdrops\n- Apple TV+ tab in Series, plus recommendations and ratings in Movies and Series\n- Copy picker: every copy of a movie shows, labelled with its resolution and format\n- Home plays the 1080p copy of a movie; Back from a movie opened from Home returns to Home\n- Player pop-ups — guide, channels, favourites — now open inside the player\n- Fixed the guide source that showed as \"null\"; junk guide entries are cleaned up on their own\n- Add Playlist in the top menu, and search inside Live TV categories"
 }
