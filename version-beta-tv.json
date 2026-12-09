@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "versionName": "1.2.32",
+  "versionCode": 135,
+  "versionName": "1.2.33",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "- Copy picker: a copy's row now leads with its resolution — the category name no longer stands in for it\n- Copy picker: stream info (resolution, format, bandwidth) waits longer for the panel, retries once, and is remembered — reopening the picker shows it right away"
+  "notes": "- On start-up the app now asks before refreshing the guide — Refresh now or Later\n- Copy picker: copies with no resolution of their own are labelled 1080p\n- Ronin 2 is no longer built in — an existing Ronin 2 playlist keeps working as a plain playlist"
 }
