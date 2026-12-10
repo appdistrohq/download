@@ -1,6 +1,6 @@
 {
-  "versionCode": 137,
-  "versionName": "1.2.35",
+  "versionCode": 138,
+  "versionName": "1.2.36",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "• New Ronin Core engine — Ronin now runs on its own engine\n• Downloads folder is now Ronin — existing downloads move over automatically\n• Everything carries over: playlists, favourites, history, settings\n• Sleep timer: if you use screen-off, you may need to turn it back on once"
+  "notes": "• Hero preview now plays the movie or show itself — 10 minutes in, or your resume point (trailers only if a copy won't load)\n• Movies and Series tabs: no more repeats across rails, and rails fill up properly\n• Movies service logos are bigger, like Series — and Movies and Series now share one sort\n• Sports Centre syncs at startup and every 12 hours\n• Sports: league pages list every team — follow teams, open a team for its schedule and the table, and pin your leagues to the Sports home\n• Team pages wear their own colours with a big faded logo\n• Fixed missing artwork in the copy picker for some titles"
 }
