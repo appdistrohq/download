@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "1.2.38",
+  "versionCode": 141,
+  "versionName": "1.2.39",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "• New startup intro — the Ronin logo plays with sound when the app opens\n• Movies and Series tabs now lead with chart rails — Top 10, Trending, Popular, Top Rated — ahead of the genre rails\n• Sports Centre redesigned — Up Next for your teams, a guide view inside each league, and a My Teams page\n• Service and network logos are bigger, and the same size in Movies and Series\n• New Home background — the samurai under the red moon shows when Home is empty"
+  "notes": "• Sports Centre completely redone — Up Next match cards, leagues with logos, and a My Teams page\n• Inside a league: guide view with the standings beside the matches\n• Team and league logos throughout Sports Centre, channel shown on every match\n• Splash screen now says RONIN"
 }
