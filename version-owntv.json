@@ -1,6 +1,6 @@
 {
-  "versionCode": 138,
-  "versionName": "1.2.36",
+  "versionCode": 139,
+  "versionName": "1.2.37",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "• Hero preview now plays the movie or show itself — 10 minutes in, or your resume point (trailers only if a copy won't load)\n• Movies and Series tabs: no more repeats across rails, and rails fill up properly\n• Movies service logos are bigger, like Series — and Movies and Series now share one sort\n• Sports Centre syncs at startup and every 12 hours\n• Sports: league pages list every team — follow teams, open a team for its schedule and the table, and pin your leagues to the Sports home\n• Team pages wear their own colours with a big faded logo\n• Fixed missing artwork in the copy picker for some titles"
+  "notes": "• Movie previews now play a 1080p copy or the trailer — never a 4K file\n• Preview start smoothed — no more black-frame flash when a preview starts\n• Categories sidebar now returns to where you left off instead of jumping back to Search"
 }
