@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.42",
-  "versionCode": 66,
+  "versionName": "1.3.43",
+  "versionCode": 67,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.42/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.43/app.apk",
   "mandatory": false,
-  "notes": "• Movies and Series tabs now lead with each service's real charts: Top 10 in Canada, Top and Latest on Netflix, Prime Video, Disney+ and Apple TV+\n• Hulu and HBO tabs lead with Trending, Popular and Top Rated\n• No title repeats across the rails in a tab anymore — genre rails and All titles follow underneath"
+  "notes": "• New: the Ronin intro now plays when the app starts — face, grimace and drums, once per cold start (tap to skip)\n• Removed: any leftover Ronin 2 playlist is now cleaned out automatically, including synced copies"
 }
