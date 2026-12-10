@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.39",
-  "versionCode": 63,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.39/app.apk",
-  "notes": "• Casting is here: cast movies and shows to a Chromecast, Shield or a TV with Chromecast built in — the phone becomes the remote\n• Live TV casting too: cast a live channel and switch channels on the phone, the TV follows\n• New Apple TV+ tab in Series\n• Category search in the guide drawer\n• Ronin 2: pick your portal at sign-in — only that portal is used\n• Fixed: the app could reopen saying no playlists were enabled until it was force-closed"
+  "versionName": "1.3.47",
+  "versionCode": 71,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.47/app.apk",
+  "notes": "• Movies and Series now have service tabs — Netflix, Prime Video, Disney+, Hulu, Apple TV+ and HBO\n• Chart rails in each tab — Top 10 Canada, Top and Latest, checked against your full playlist\n• No title repeats between chart, New and genre rails\n• Reorder categories — long-press a category, then Move up / Move down\n• Add your playlist prompt on Home when no playlist is set up\n• Add any Xtream Codes playlist with its address, username and password\n• Old Ronin 2 playlists are removed automatically"
 }
