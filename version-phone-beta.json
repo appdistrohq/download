@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.40",
-  "versionCode": 64,
+  "versionName": "1.3.41",
+  "versionCode": 65,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.40/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.41/app.apk",
   "mandatory": false,
-  "notes": "• New: a fresh install now offers Add a playlist right on Home — no digging through settings\n• New: add any Xtream Codes playlist — pick Xtream Codes in the Add Playlist form and enter the server address, username and password\n• Ronin 2 is no longer built in — add that provider through Xtream Codes instead. Your saved Ronin 2 playlist is untouched; if it stopped loading, delete it and re-add it there\n• Sign-in now ignores stray spaces at the start or end of the username and password"
+  "notes": "• New: Movies now has streaming service tabs — Netflix, Prime Video, Disney+, Hulu, Apple TV+ — with the services' logos\n• New: Series network tabs show their logos too\n• Inside every tab: genre rails — New first, then genre rails, All titles at the end — and only titles your playlist carries\n• Fixed: a stray backslash in the Home playlist prompt text"
 }
