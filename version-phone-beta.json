@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.43",
-  "versionCode": 67,
+  "versionName": "1.3.44",
+  "versionCode": 68,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.43/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.44/app.apk",
   "mandatory": false,
-  "notes": "• New: the Ronin intro now plays when the app starts — face, grimace and drums, once per cold start (tap to skip)\n• Removed: any leftover Ronin 2 playlist is now cleaned out automatically, including synced copies"
+  "notes": "• Movies service tabs now show the same big network logos as Series"
 }
