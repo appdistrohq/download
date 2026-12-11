@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "1.2.40",
+  "versionCode": 141,
+  "versionName": "1.2.39",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "• Sports Centre home is now the home — old leagues screen gone\n• Pin any league to Sports home and the side menu (hold OK)\n• Add team card on Sports home\n• New startup intro — flames, smaller on screen\n• VOD troubleshooting announcement for new Ronin installs\n• Stable updates pop up with the changelog — Update now or later\n• Chart rails check your full playlist; no repeats between rails"
+  "notes": "• Sports Centre completely redone — Up Next match cards, leagues with logos, and a My Teams page\n• Inside a league: guide view with the standings beside the matches\n• Team and league logos throughout Sports Centre, channel shown on every match\n• Splash screen now says RONIN"
 }
