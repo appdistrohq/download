@@ -1,6 +1,6 @@
 {
-  "versionCode": 145,
-  "versionName": "1.2.40",
+  "versionCode": 147,
+  "versionName": "1.2.42",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta/app.apk",
-  "notes": "• Sports home is now the home — Up Next cards, leagues row, My Teams\n• Pin any league (hold OK); pinned leagues fill the league side menu\n• \"+ Add team\" card in My Teams\n• New intro with flames, smaller on screen\n• VOD troubleshooting announcement for new installs\n• Stable update pop-up shows what's coming, update now or later\n• Chart rails match your full playlist, no repeats"
+  "notes": "• Action needed: Ronin updates are moving to a new app\n• Install it with Downloader code 9327733\n• Sign in to restore everything, then remove this old app"
 }
