@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "1.2.41",
+  "versionCode": 148,
+  "versionName": "1.2.43",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• New Ronin app — installs beside the old one, sign in to restore everything\n• Final intro: fire centred in the eyes, drum ending fades out\n• Service tabs across the top in Movies and Series\n• UFC cards show fighter faces and the card name\n• Live TV and Guide back in provider order\n• Picking Later on the guide prompt stops queued syncs too\n• Hero preview starts clean, no black flash or size jump\n• VOD announcement now shows after account sign-in restore"
+  "notes": "• All streaming tabs across the screen, no scrolling; options above search\n• Preview plays in the backdrop art frame, no screen jump\n• Team background art always shows\n• Detail background from streaming tabs fixed\n• Back returns to where you selected the title\n• EPG prompt shows on fresh install after sign-in"
 }
