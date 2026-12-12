@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
-  "versionName": "1.2.43",
+  "versionCode": 152,
+  "versionName": "1.2.46",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• All streaming tabs across the screen, no scrolling; options above search\n• Preview plays in the backdrop art frame, no screen jump\n• Team background art always shows\n• Detail background from streaming tabs fixed\n• Back returns to where you selected the title\n• EPG prompt shows on fresh install after sign-in"
+  "notes": "• Lite mode for older Firesticks: Settings → Video Player → Lite mode, then restart\n• NEW badge on icon to tell new app from old\n• Bigger text on VOD troubleshooting announcement\n• Guide opens on first group, follows group reorder"
 }
