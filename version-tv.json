@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "1.2.33",
+  "versionCode": 145,
+  "versionName": "1.2.40",
   "apkUrl": "https://github.com/appdistrohq/download/releases/latest/download/app.apk",
-  "notes": "- On start-up the app now asks before refreshing the guide — Refresh now or Later — so a big guide never slows the TV down on launch\n- Account sync rebuilt: favourites, watched history, and where you left off now sync properly between your devices\n- Kids section, with its own rails, search, and backdrops\n- Apple TV+ tab in Series, plus recommendations and ratings in Movies and Series\n- Copy picker: every copy of a movie shows, labelled with its resolution and format\n- Home plays the 1080p copy of a movie; Back from a movie opened from Home returns to Home\n- Player pop-ups — guide, channels, favourites — now open inside the player\n- Fixed the guide source that showed as \"null\"; junk guide entries are cleaned up on their own\n- Add Playlist in the top menu, and search inside Live TV categories"
+  "notes": "• Sports home is now the home — Up Next cards, leagues row, My Teams\n• Pin any league (hold OK); pinned leagues fill the league side menu\n• \"+ Add team\" card in My Teams\n• New intro with flames, smaller on screen\n• VOD troubleshooting announcement for new installs\n• Stable update pop-up shows what's coming, update now or later\n• Chart rails match your full playlist, no repeats"
 }
