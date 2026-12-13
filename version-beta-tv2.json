@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "1.2.47",
+  "versionCode": 154,
+  "versionName": "1.2.48",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Share titles with short link, send to friends in Ronin\n• Friends: add by username, see their favourites/watchlist\n• New-episode alerts for favourited series\n• Team/fighter info pages, UFC headshots\n• New intro"
+  "notes": "• Lite mode redo: no Sports Centre, Live TV + Movies/Series\n• Share, friends, new-episode alerts fixes"
 }
