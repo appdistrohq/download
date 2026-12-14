@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.56",
-  "versionCode": 80,
+  "versionName": "1.3.57",
+  "versionCode": 81,
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.56/app.apk",
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.57/app.apk",
   "mandatory": false,
-  "notes": "• Tap team rows in match cards to open that team page\n• Movies: new Lists tab with curated rails"
+  "notes": "• Movies: curated list rails now on top of provider rails"
 }
