@@ -1,6 +1,6 @@
 {
-  "versionCode": 159,
-  "versionName": "1.2.53",
+  "versionCode": 161,
+  "versionName": "1.2.55",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Guide sync asks first\n• Live TV opens on first group\n• Movies Lists rails + rotating hero fixes"
+  "notes": "• New movie rails on top\n• UFC fighter crash fix\n• Guide sync asks first"
 }
