@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "1.2.49",
+  "versionCode": 156,
+  "versionName": "1.2.50",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Lite mode redo: no Sports Centre, Live TV + Movies/Series\n• Share, friends, new-episode alerts fixes"
+  "notes": "• Movies Lists tab: latest releases, MCU, collections\n• Preview stops after 2 minutes\n• Live events in Sports Centre"
 }

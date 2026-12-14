@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "1.2.49",
+  "versionCode": 156,
+  "versionName": "1.2.50",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Ronin Lite: Live TV + Movies/Series, no Sports Centre\n• Built for older Firesticks"
+  "notes": "• Movies Lists tab\n• Preview stops after 2 minutes"
 }
