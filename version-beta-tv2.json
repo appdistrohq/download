@@ -1,6 +1,6 @@
 {
-  "versionCode": 161,
-  "versionName": "1.2.55",
+  "versionCode": 162,
+  "versionName": "1.2.56",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• New movie rails on top\n• UFC fighter crash fix\n• Guide sync asks first"
+  "notes": "• Combined rail\n• CA/US/UK\n• Landing rails\n• Sports refresh\n• Guide prompt + URL hidden"
 }
