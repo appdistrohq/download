@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
-  "versionName": "1.2.43",
+  "versionCode": 162,
+  "versionName": "1.2.56",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv2-stable/app.apk",
-  "notes": "• All streaming tabs across the screen, no scrolling; options above search\n• Preview plays in the backdrop art frame, no screen jump\n• Team background art always shows\n• Detail background from streaming tabs fixed\n• Back returns to where you selected the title\n• EPG prompt shows on fresh install after sign-in"
+  "notes": "• New movie rails: Latest Releases, MCU Chronological, Movie Collections\n• Live categories ordered Canada, US, UK first\n• Sports Centre auto-refreshes; UFC fighter crash fix\n• Guide sync asks first; guide address hidden\n• Lite rotating hero restored"
 }
