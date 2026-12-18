@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.63",
-  "versionCode": 87,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.63/app.apk",
+  "versionName": "1.3.64",
+  "versionCode": 88,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.64/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Fixed a startup crash\n• Adult channels, movies and series no longer appear in Recent channels or Continue Watching\n• Bug fixes and improvements"
+  "notes": "• Fixed sign-in needing a second tap\n• Fixed Later on the playlist password prompt\n• Bug fixes and improvements"
 }
