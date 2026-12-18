@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.65",
-  "versionCode": 89,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.65/app.apk",
+  "versionName": "1.3.66",
+  "versionCode": 90,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.66/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Fixed Home staying empty after sign-in\n• Bug fixes and improvements"
+  "notes": "\u2022 Parental lock on by default (PIN 0000, changeable in Settings)\n\u2022 Add a playlist moved to Settings \u2192 Account\n\u2022 Fixed trailer sound\n\u2022 Home refreshes right after playlist password entry\n\u2022 Bug fixes and improvements"
 }
