@@ -1,6 +1,6 @@
 {
-  "versionCode": 162,
-  "versionName": "1.2.56",
+  "versionCode": 163,
+  "versionName": "1.2.57",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Combined rail\n• CA/US/UK\n• Landing rails\n• Sports refresh\n• Guide prompt + URL hidden"
+  "notes": "• Expandable movie rails + rotation\n• Adult out of Continue Watching / recents\n• Crash fixes\n• Synopsis More expand\n• Lite logo intro"
 }
