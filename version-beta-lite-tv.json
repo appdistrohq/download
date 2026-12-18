@@ -1,6 +1,6 @@
 {
-  "versionCode": 163,
-  "versionName": "1.2.57",
+  "versionCode": 164,
+  "versionName": "1.2.58",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Expandable movie rails + rotation\n• Adult out of Continue Watching / recents\n• Crash fixes\n• Synopsis More expand\n• Lite logo intro"
+  "notes": "• Parental lock on by default (PIN 0000, changeable in Settings)\n• Guide sync asks first on fresh install\n• Lite: no intro\n• Expandable movie rails + rotation\n• Adult out of Continue Watching / recents"
 }
