@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.67",
-  "versionCode": 91,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.67/app.apk",
+  "versionName": "1.3.68",
+  "versionCode": 92,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.68/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "\u2022 Locked categories stay visible \u2014 tap, enter PIN, that category unlocks\n\u2022 Add Playlist in Settings under Account\n\u2022 Trailer sound fix\n\u2022 Bug fixes and improvements"
+  "notes": "\u2022 Fixed trailers not playing\n\u2022 Bug fixes and improvements"
 }
