@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.73",
-  "versionCode": 97,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.73/app.apk",
+  "versionName": "1.3.74",
+  "versionCode": 98,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.74/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Fixed trailer sound and slow start\n• Bug fixes and improvements"
+  "notes": "• Fixed Continue Without Account and back on sign-in screen\n• Fixed trailer sound and slow start\n• Bug fixes and improvements"
 }
