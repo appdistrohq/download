@@ -1,6 +1,6 @@
 {
-  "versionCode": 166,
-  "versionName": "1.2.60",
+  "versionCode": 168,
+  "versionName": "1.2.62",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Crash fix: opens past logo\n• Daily 3 AM sync\n• Play icon removed, Ronin logo everywhere\n• Parental lock: tap category, PIN unlocks that category\n• Account expiry on Home"
+  "notes": "• Launcher logo restored\n• Expiration pill far right, white writing\n• Playlist pill clickable on Home\n• Crash fix + daily 3 AM sync"
 }
