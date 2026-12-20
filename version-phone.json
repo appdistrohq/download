@@ -1,6 +1,8 @@
 {
-  "versionName": "1.3.47",
-  "versionCode": 71,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.47/app.apk",
-  "notes": "• Movies and Series now have service tabs — Netflix, Prime Video, Disney+, Hulu, Apple TV+ and HBO\n• Chart rails in each tab — Top 10 Canada, Top and Latest, checked against your full playlist\n• No title repeats between chart, New and genre rails\n• Reorder categories — long-press a category, then Move up / Move down\n• Add your playlist prompt on Home when no playlist is set up\n• Add any Xtream Codes playlist with its address, username and password\n• Old Ronin 2 playlists are removed automatically"
+  "versionName": "1.3.74",
+  "versionCode": 98,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.74/app.apk",
+  "minSupportedVersionCode": 1,
+  "mandatory": false,
+  "notes": "• Pick a profile avatar at sign-up, or use your own photo\n• Search for users by username to add friends\n• Latest Releases / MCU / Movie Collections rails expand to a full grid\n• Locked categories stay visible — tap, enter PIN, that category unlocks\n• Fixed trailers: sound + fast start\n• Fixed sign-in needing a second tap\n• Bug fixes and improvements"
 }
