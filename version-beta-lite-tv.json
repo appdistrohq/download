@@ -1,6 +1,6 @@
 {
-  "versionCode": 168,
-  "versionName": "1.2.62",
+  "versionCode": 169,
+  "versionName": "1.2.63",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Launcher logo restored\n• Expiration pill far right, white writing\n• Playlist pill clickable on Home\n• Crash fix + daily 3 AM sync"
+  "notes": "• VPN fix, toggle + top indicator\n• Blocked-channel VPN prompt\n• Speed test in Settings\n• Live Right focuses preview, OK fullscreen\n• Previews capped 1080 / trailer fallback\n• Skip credits white writing\n• Movies rails + Left focus fix\n• Paramount+ tab, originals-only tabs"
 }
