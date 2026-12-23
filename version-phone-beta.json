@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.75",
-  "versionCode": 99,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.75/app.apk",
+  "versionName": "1.3.76",
+  "versionCode": 100,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.76/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Notifications fixed — new episode + friend request/suggestion alerts\n• VPN indicator + speed test with history\n• Series search fixed\n• Recently Added rail in Series\n• Bug fixes and improvements"
+  "notes": "• Background notifications — alerts arrive with the app closed\n• Episode air dates in Series\n• Speed test accuracy improved\n• Bug fixes and improvements"
 }
