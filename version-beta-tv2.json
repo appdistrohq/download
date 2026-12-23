@@ -1,6 +1,6 @@
 {
-  "versionCode": 170,
-  "versionName": "1.2.64",
+  "versionCode": 171,
+  "versionName": "1.2.65",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Speed test history\n• Guide order\n• VPN pill toggle\n• Originals deeper\n• Rail fix\n• Playback limit\n• Quick setup\n• Speed fix"
+  "notes": "• Clipping\n• Title\n• Multi"
 }
