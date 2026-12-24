@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.76",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.76/app.apk",
+  "versionName": "1.3.77",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.77/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Background notifications — alerts arrive with the app closed\n• Episode air dates in Series\n• Speed test accuracy improved\n• Bug fixes and improvements"
+  "notes": "• Speed test result + history now publish\n• VPN pill is a toggle switch\n• Account expiration date beside VPN pill\n• Bug fixes and improvements"
 }
