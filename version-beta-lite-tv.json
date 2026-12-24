@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "1.2.65",
+  "versionCode": 173,
+  "versionName": "1.2.67",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Row clipping fix all tabs\n• Title details fix\n• Multi-connection playback"
+  "notes": "• Remote support (admin request, you Allow/Deny)\n• Movie/Series tiles back to full size"
 }
