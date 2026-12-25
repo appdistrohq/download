@@ -1,6 +1,6 @@
 {
-  "versionCode": 174,
-  "versionName": "1.2.68",
+  "versionCode": 175,
+  "versionName": "1.2.69",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Movie tiles back to full size\n• Remote support fix for Firestick\n• Rotten Tomatoes score fix"
+  "notes": "• Movies screen layout fix\n• Remote support connection fix\n• Expiry reminder (3 days)"
 }
