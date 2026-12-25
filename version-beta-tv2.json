@@ -1,6 +1,6 @@
 {
-  "versionCode": 173,
-  "versionName": "1.2.67",
+  "versionCode": 174,
+  "versionName": "1.2.68",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Remote support (admin request, you Allow/Deny)\n• Movie/Series tiles back to full size"
+  "notes": "• Movie tiles back to full size\n• Remote support fix for Firestick\n• Rotten Tomatoes score fix"
 }
