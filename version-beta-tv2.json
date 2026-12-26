@@ -1,12 +1,6 @@
 {
-  "versionCode": 176,
-  "versionName": "1.2.70",
+  "versionCode": 178,
+  "versionName": "1.2.72",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Settings in bottom rail\n• Remote support connection fix\n• Movies scrolling stays on tiles"
+  "notes": "• Settings is now in the bottom menu — tap the gear to open it\n• Movies screen rebuilt: smoother scrolling from row to row, with full-size posters\n• Movie and Series rows no longer get cut off at the top\n• Fixed wrong movie/series details showing for some titles\n• Rotten Tomatoes scores now show on more titles\n• Paramount+ tab added to Movies and Series\n• Streaming tabs now show that service's originals, with more titles found\n• Expandable Movie rows and full synopsis view\n• Guide now lists Canada, then US, then UK channels first\n• Press Right in Live TV to focus the playing preview, OK for full screen\n• VPN status now shows at the top — select it to turn VPN on or off\n• Helpful prompt if a channel looks blocked, with a quick way to turn on VPN\n• New speed test in Settings, with history showing whether VPN was on\n• Parental lock is on by default — adult categories need a PIN to open (default PIN 0000)\n• Adult titles no longer appear in Continue Watching or recents\n• Account expiration date now shows at the top of the screen\n• Reminder appears when your account expires in 3 days or less\n• Quicker first-time setup — goes straight to Set up Ronin\n• Accounts with more than 1 connection can play on that many devices at once\n• Clearer Skip intro, Skip credits and Play next buttons\n• Bug fixes and improvements"
 }
-
-
-
-
-
-
