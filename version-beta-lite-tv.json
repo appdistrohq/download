@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "1.2.69",
+  "versionCode": 176,
+  "versionName": "1.2.70",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Movies screen layout fix\n• Remote support connection fix\n• Expiry reminder (3 days)"
+  "notes": "• Settings in bottom rail\n• Remote support connection fix\n• Movies scrolling stays on tiles"
 }
