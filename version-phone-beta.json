@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.77",
-  "versionCode": 101,
-  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.77/app.apk",
+  "versionName": "1.3.78",
+  "versionCode": 102,
+  "apkUrl": "https://github.com/appdistrohq/download/releases/download/phone-v1.3.78/app.apk",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "notes": "• Speed test result + history now publish\n• VPN pill is a toggle switch\n• Account expiration date beside VPN pill\n• Bug fixes and improvements"
+  "notes": "• Speed test works with VPN on\n• OpenVPN credentials sync with your account\n• Bug fixes and improvements"
 }
