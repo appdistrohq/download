@@ -1,6 +1,6 @@
 {
-  "versionCode": 179,
-  "versionName": "1.2.73",
+  "versionCode": 180,
+  "versionName": "1.2.74",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Renew option on expiration reminder — choose same or 1/3/6/12 months, donation based\n• Down from top pills returns into menu\n• VPN credentials sync with your Ronin account\n• Sync percentage shown while playlist syncs\n• Movie count now matches playlist total\n• Streaming tabs open instantly from cache"
+  "notes": "• Renew donation amounts + QR code\n• Trailers buffer before playing\n• Categories open with Left from custom rails\n• Streaming tabs load faster\n• Guide starts at top"
 }
