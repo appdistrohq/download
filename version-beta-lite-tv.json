@@ -1,6 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "1.2.75",
+  "versionCode": 182,
+  "versionName": "1.2.76",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Renew wording cleaned up\n• Renew amount shown before sending\n• Wicked renew fixed 2 connections\n• VPN prompt when channel fails or buffers"
+  "notes": "• Renew amounts beside each term\n• Renew screen cleaned up"
 }
