@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "1.2.74",
+  "versionCode": 181,
+  "versionName": "1.2.75",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Renew donation amounts + QR code\n• Trailers buffer before playing\n• Categories open with Left from custom rails\n• Streaming tabs load faster\n• Guide starts at top"
+  "notes": "• Renew wording cleaned up\n• Renew amount shown before sending\n• Wicked renew fixed 2 connections\n• VPN prompt when channel fails or buffers"
 }
