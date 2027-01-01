@@ -1,6 +1,6 @@
 {
-  "versionCode": 184,
-  "versionName": "1.2.78",
+  "versionCode": 185,
+  "versionName": "1.2.79",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-beta2/app.apk",
-  "notes": "• Dark theme and red accent default\n• VPN prompt right away\n• Try again fixed\n• Renew send-or-scan line"
+  "notes": "• Account and Friends back\n• Cast opens only when you select More\n• Dark theme and red accent default\n• VPN prompt right away\n• Try again fixed\n• Renew send-or-scan line"
 }
