@@ -1,6 +1,6 @@
 {
-  "versionCode": 186,
-  "versionName": "1.2.80",
+  "versionCode": 187,
+  "versionName": "1.2.81",
   "apkUrl": "https://github.com/appdistrohq/download/releases/download/tv-lite-beta/app.apk",
-  "notes": "• Movie previews off by default\n• VPN toggle on player screen\n• Prompt takes over playback menu\n• Free Proton VPN setup QR code\n• Versions dropdown on movie page\n• Bitrate warning for buffering\n• Sort movies by Rotten Tomatoes"
+  "notes": "• Faster Rotten Tomatoes sort\n• LITE badge in About"
 }
